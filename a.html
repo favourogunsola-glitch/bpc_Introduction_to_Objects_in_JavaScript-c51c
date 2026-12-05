@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Document</title>
+   <style>
+      body{ background-color: lightgray;}
+      h1{color:orange;}
+      .card-label{font-size: 11px; color: blue; text-transform: uppercase;}
+      pre{font-size: 13px; color: black;}
+   </style>
+   <link rel="stylesheet"
+
+href="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+</head>
+<body class="py-4"
+<div class="container">
+   <h1 class="mb-1">My Phone contact</h1>
+   <p class="text-muted mb-4">Introduction to objects in Javascript grade4-6</p>
+</div>
+
+
+<div class="card shadow-sm mb-3" style="max-width:400px;">
+    <div class="card-body">
+        <h5 class="card-title" style="color:#FF5A43;">Contact Details</h5>
+        <ul class="list-group list-group-flush">
+            <li class="list-group-item">
+                <span class="card-label d-block">Name</span>
+                <strong id="name">--</strong>
+            </li>
+            <li class="list-group-item">
+                <span class="card-label d-block">Phone</span>
+                <strong id="phone">--</strong>
+            </li>
+            <li class="list-group-item">
+                <span class="card-label d-block">School</span>
+                <strong id="school">--</strong>
+            </li>
+            <li class="list-group-item">
+                <span class="card-label d-block">City</span>
+                <strong id="city">--</strong>
+            </li>
+        </ul>
+    </div>
+</div>
+
+
+<div class="card shadow-sm" style="max-width:400px;">
+    <div class="card-body">
+        <h6 style="color:#FF5A43;">JavaScript Object Used</h6>
+        <pre id="codeDisplay"
+             class="bg-light p-3 rounded border mb-0"></pre>
+    </div>
+</div>
+<script>
+   
+var myContact = {
+    name: "Riya Sharma",
+    phone: "98765-43210",
+    school: "Sunrise Academy",
+    city: "Mumbai"
+};
+
+
+var nameEl = document.getElementById("name");
+var phoneEl = document.getElementById("phone");
+nameEl.textContent = myContact.name;
+phoneEl.textContent = myContact.phone;
+
+
+var schoolEl = document.getElementById("school");
+var cityEl = document.getElementById("city");
+schoolEl.textContent = myContact["school"];
+cityEl.textContent = myContact["city"];
+
+
+var codeEl = document.getElementById("codeDisplay");
+codeEl.textContent =
+    'var myContact = {\n' +
+    '  name: "' + myContact.name + '",\n' +
+    '  phone: "' + myContact.phone + '",\n' +
+    '  school: "' + myContact["school"] + '",\n' +
+    '  city: "' + myContact["city"] + '"\n' +
+    '};';
+</script>
+      
+
+
+   <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+</body>
+</html>
+
+
+<!--
+1) Start the HTML document.
+   a) Use `<!DOCTYPE html>` to define the page as an HTML5 document.
+   b) Open the `<html>` tag and set the language as English.
+
+2) Create the head section.
+   a) Add character encoding using `<meta charset="UTF-8">`.
+   b) Set the page title as "My Phone Contact".
+   c) Link Bootstrap 5 CSS using the CDN link.
+   d) Add internal CSS using the `<style>` tag.
+
+3) Style the webpage.
+   a) Set a light grey background for the page.
+   b) Style the main heading with orange colour.
+   c) Style small labels using `.card-label`.
+   d) Style the code display area using `pre`.
+
+4) Create the main content container.
+   a) Use Bootstrap `container` to keep content centred.
+   b) Add the page heading and lesson subtitle.
+
+5) Create the contact card.
+   a) Use a Bootstrap card to display contact details.
+   b) Add list items for name, phone, school, and city.
+   c) Give each value an ID so JavaScript can update it.
+   d) Use placeholder dashes before the values are added.
+
+6) Create the code display card.
+   a) Add another Bootstrap card below the contact card.
+   b) Add a `<pre>` element with the ID `codeDisplay`.
+   c) Use it to show the JavaScript object as code.
+
+7) Create the JavaScript object.
+   a) Create an object named `myContact`.
+   b) Store name, phone, school, and city as object properties.
+
+8) Use dot notation.
+   a) Select the name and phone elements using `getElementById()`.
+   b) Use `myContact.name` to display the name.
+   c) Use `myContact.phone` to display the phone number.
+
+9) Use bracket notation.
+   a) Select the school and city elements.
+   b) Use `myContact["school"]` to display the school.
+   c) Use `myContact["city"]` to display the city.
+
+10) Show the object in the code box.
+   a) Select the `codeDisplay` element.
+   b) Build the object text using property values.
+   c) Use `textContent` to display the formatted code.
+
+11) Close the `<script>`, `<body>`, and `<html>` tags to complete the webpage.
+-->
